@@ -1,4 +1,4 @@
-# Hi, I'm Anmol Yadav
+# Hi, I'm K
 
 I'm a software developer focused on machine learning, data science, and practical full-stack applications. I enjoy turning models into useful tools and contributing to open-source projects.
 
