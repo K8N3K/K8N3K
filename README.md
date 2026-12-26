@@ -5,11 +5,13 @@ I'm a software developer focused on machine learning, data science, and practica
 ## Recent Contributions
 
 - Building **[Future Expenditure Forecaster](https://github.com/K8N3K/Future_Expenditure_Forecaster)**: an expense forecasting app with FastAPI, local receipt extraction using Donut, SQLite/IndexedDB storage, and interactive category dashboards.
+- Starting **[Financial Transaction Anomaly Detection](https://github.com/K8N3K/financial-transaction-anomaly-detection)**: a behavioural fraud-detection project using historical card activity, Sparkov transactions, and statistical and machine-learning models.
 - Contributing to **[Oppia](https://github.com/oppia/oppia)**: open pull request [#28467](https://github.com/oppia/oppia/pull/28467) migrates translation submitter accomplishment acceptance tests to Playwright.
 
 ## Featured Projects
 
 - [Future Expenditure Forecaster](https://github.com/K8N3K/Future_Expenditure_Forecaster) - ML-powered spending forecasts and JPEG receipt subtotal extraction with a FastAPI backend.
+- [Financial Transaction Anomaly Detection](https://github.com/K8N3K/financial-transaction-anomaly-detection) - Behaviour-based anomaly detection using card history and fraud classification experiments.
 - [PR Mentor](https://github.com/K8N3K/PR_MENTOR) - AI-powered code review and learning assistant for beginner open-source contributors.
 - [Plant Disease Classifier](https://github.com/K8N3K/plant_disease_classifier) - CNN-based plant disease detection with Docker support and deployment.
 - [Movie Recommendation System](https://github.com/K8N3K/Movie_Recommendation_System) - Python-based movie recommender packaged with Docker.
